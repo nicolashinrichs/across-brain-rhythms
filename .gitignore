@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.Python
+*.egg-info/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# Local environment and secrets
+.env
+.env.local
+*.key
+
+# Editor / OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.orig
+
+# Decompressed data: the pipeline scripts in code/ read .json expanded from the tracked .json.gz.
+# Ignore the expanded large files; the small .json below are tracked directly.
+/data/raw/*.json
+/data/interim/*.json
+/data/processed/classified.json
+/data/processed/classified_v2.json
+/data/processed/foundational_citation_ranking.json
+/data/processed/foundational_citation_ranking_v2.json
+/data/derived/slim_classified_v2.json
+/data/derived/slim_dedup_v2.json
+/data/archived/foundational_citation_ranking.json
+/data/archived/foundational_citation_ranking_v2.json

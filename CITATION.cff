@@ -1,0 +1,56 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite the paper given under preferred-citation."
+title: "Across-Brain Rhythms: code and data"
+type: dataset
+repository-code: "https://github.com/nicolashinrichs/across-brain-rhythms"
+license: MIT
+authors:
+  - given-names: Nicolás
+    family-names: Hinrichs
+    affiliation: "Neural Data Science and Statistical Computing Group, Max Planck Institute for Human Cognitive and Brain Sciences, Leipzig, Germany"
+    orcid: "https://orcid.org/0000-0003-4969-9644"
+  - given-names: Merle
+    family-names: Fairhurst
+    affiliation: "Chair of Social Affective Touch, Centre for Tactile Internet with Human-in-the-Loop (CeTI), Technische Universität Dresden, Dresden, Germany"
+    orcid: "https://orcid.org/0000-0001-6540-5891"
+  - given-names: Benjamin
+    family-names: Rieger
+    affiliation: "Chair of Social Affective Touch, Centre for Tactile Internet with Human-in-the-Loop (CeTI), Technische Universität Dresden, Dresden, Germany"
+    orcid: "https://orcid.org/0009-0001-2900-7332"
+  - given-names: Konrad
+    family-names: Lehmann
+    affiliation: "Clinical Psychology and Behavioral Neuroscience, Faculty of Psychology, TUD Dresden University of Technology, Dresden, Germany"
+    orcid: "https://orcid.org/0000-0002-9375-2222"
+  - given-names: Dimitris
+    family-names: Bolis
+    affiliation: "Laboratory for Autism and Neurodevelopmental Disorders, Center for Neuroscience and Cognitive Systems, Istituto Italiano di Tecnologia, Rovereto, Italy"
+    orcid: "https://orcid.org/0000-0001-9656-8685"
+  - given-names: Agustín
+    family-names: Ibáñez
+    affiliation: "Latin American Brain Health Institute (BrainLat), Universidad Adolfo Ibáñez, Santiago, Chile; Global Brain Health Institute, Trinity College Dublin, Dublin, Ireland; Department of Biophysics, School of Medicine, Istanbul Medipol University, Istanbul, Türkiye; Barcelonaβeta Brain Research Center (BBRC), Pasqual Maragall Foundation, Barcelona, Spain; Cognitive Neuroscience Center (CNC), Universidad de San Andrés, Buenos Aires, Argentina"
+    orcid: "https://orcid.org/0000-0001-6758-5101"
+  - given-names: Leonhard
+    family-names: Schilbach
+    affiliation: "Department of General Psychiatry 2, LVR-Klinikum Düsseldorf / Kliniken der Heinrich-Heine-Universität, Düsseldorf, Germany; Department of Psychiatry and Psychotherapy, University Hospital, Ludwig-Maximilians-Universität, Munich, Germany"
+    orcid: "https://orcid.org/0000-0001-5547-8309"
+preferred-citation:
+  type: article
+  title: "Across-Brain Rhythms"
+  journal: "Neuroscience & Biobehavioral Reviews"
+  status: submitted
+  year: 2026
+  authors:
+    - given-names: Nicolás
+      family-names: Hinrichs
+    - given-names: Merle
+      family-names: Fairhurst
+    - given-names: Benjamin
+      family-names: Rieger
+    - given-names: Konrad
+      family-names: Lehmann
+    - given-names: Dimitris
+      family-names: Bolis
+    - given-names: Agustín
+      family-names: Ibáñez
+    - given-names: Leonhard
+      family-names: Schilbach

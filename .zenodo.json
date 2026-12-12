@@ -1,0 +1,16 @@
+{
+  "title": "Across-Brain Rhythms: code and data",
+  "upload_type": "dataset",
+  "description": "<p>Code and data for the review article \"Across-Brain Rhythms\" by Nicolás Hinrichs, Merle Fairhurst, Benjamin Rieger, Konrad Lehmann, Dimitris Bolis, Agustín Ibáñez and Leonhard Schilbach (Neuroscience &amp; Biobehavioral Reviews, submitted).</p><p>No new data were collected. The bibliometric analysis uses publicly indexed records from OpenAlex, extracted on 15 May and 4 June 2026, and followed a written protocol (version 0.3, amended as version 0.4). The record holds the raw OpenAlex records, the extraction pipeline, the analysis code, the derived data files behind Fig. 1, Supplementary Fig. S1 and Supplementary Table S1 (annual counts, vocabulary and label counts, institutional credit), the precision-audit sample, and the code that draws Fig. 2, including the curvature values shown in Fig. 2b.</p><p>The corpus holds 2,199 papers from 2010 to 2025: 1,208 on rhythmic cognition, 963 on hyperscanning and 28 that meet both inclusion rules. OpenAlex records are openly licensed (CC0).</p>",
+  "creators": [
+    {"name": "Hinrichs, Nicolás", "affiliation": "Neural Data Science and Statistical Computing Group, Max Planck Institute for Human Cognitive and Brain Sciences, Leipzig, Germany", "orcid": "0000-0003-4969-9644"},
+    {"name": "Fairhurst, Merle", "affiliation": "Chair of Social Affective Touch, Centre for Tactile Internet with Human-in-the-Loop (CeTI), Technische Universität Dresden, Dresden, Germany", "orcid": "0000-0001-6540-5891"},
+    {"name": "Rieger, Benjamin", "affiliation": "Chair of Social Affective Touch, Centre for Tactile Internet with Human-in-the-Loop (CeTI), Technische Universität Dresden, Dresden, Germany", "orcid": "0009-0001-2900-7332"},
+    {"name": "Lehmann, Konrad", "affiliation": "Clinical Psychology and Behavioral Neuroscience, Faculty of Psychology, TUD Dresden University of Technology, Dresden, Germany", "orcid": "0000-0002-9375-2222"},
+    {"name": "Bolis, Dimitris", "affiliation": "Laboratory for Autism and Neurodevelopmental Disorders, Center for Neuroscience and Cognitive Systems, Istituto Italiano di Tecnologia, Rovereto, Italy", "orcid": "0000-0001-9656-8685"},
+    {"name": "Ibáñez, Agustín", "affiliation": "Latin American Brain Health Institute (BrainLat), Universidad Adolfo Ibáñez, Santiago, Chile; Global Brain Health Institute, Trinity College Dublin, Dublin, Ireland; Department of Biophysics, School of Medicine, Istanbul Medipol University, Istanbul, Türkiye; Barcelonaβeta Brain Research Center (BBRC), Pasqual Maragall Foundation, Barcelona, Spain; Cognitive Neuroscience Center (CNC), Universidad de San Andrés, Buenos Aires, Argentina", "orcid": "0000-0001-6758-5101"},
+    {"name": "Schilbach, Leonhard", "affiliation": "Department of General Psychiatry 2, LVR-Klinikum Düsseldorf / Kliniken der Heinrich-Heine-Universität, Düsseldorf, Germany; Department of Psychiatry and Psychotherapy, University Hospital, Ludwig-Maximilians-Universität, Munich, Germany", "orcid": "0000-0001-5547-8309"}
+  ],
+  "keywords": ["hyperscanning", "inter-brain synchrony", "inter-brain coupling", "interpersonal physiological synchrony", "neural oscillations", "graph Ricci curvature", "second-person neuroscience", "bibliometrics", "OpenAlex"],
+  "license": "mit"
+}

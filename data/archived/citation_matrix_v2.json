@@ -1,0 +1,64 @@
+{
+  "provenance": {
+    "stage": "05b-i_citation_matrix_v2",
+    "protocol_version": "v0.4 (amendment of v0.3)",
+    "scope": "in-corpus only; out-of-corpus is 05b-ii-a v2",
+    "split_rule": "OpenAlex type field; type==review -> reviews",
+    "source": "data/processed/classified_v2.json",
+    "boundary_n": 28,
+    "caveat": "Boundary row/col cells fragile (small n=28)."
+  },
+  "matrices": {
+    "combined": {
+      "A_only": {
+        "A_only": 1949,
+        "B_only": 133,
+        "boundary": 37
+      },
+      "B_only": {
+        "A_only": 176,
+        "B_only": 5479,
+        "boundary": 44
+      },
+      "boundary": {
+        "A_only": 59,
+        "B_only": 59,
+        "boundary": 3
+      }
+    },
+    "articles_only": {
+      "A_only": {
+        "A_only": 1770,
+        "B_only": 116,
+        "boundary": 33
+      },
+      "B_only": {
+        "A_only": 168,
+        "B_only": 4673,
+        "boundary": 39
+      },
+      "boundary": {
+        "A_only": 50,
+        "B_only": 58,
+        "boundary": 3
+      }
+    },
+    "reviews_only": {
+      "A_only": {
+        "A_only": 179,
+        "B_only": 17,
+        "boundary": 4
+      },
+      "B_only": {
+        "A_only": 8,
+        "B_only": 806,
+        "boundary": 5
+      },
+      "boundary": {
+        "A_only": 9,
+        "B_only": 1,
+        "boundary": 0
+      }
+    }
+  }
+}

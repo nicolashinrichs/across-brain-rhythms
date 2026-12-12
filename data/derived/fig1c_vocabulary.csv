@@ -1,0 +1,19 @@
+group,term,inclusion_rule_touches,A_only_per10k,A_only_papers,A_only_papers_pct,B_only_per10k,B_only_papers,B_only_papers_pct
+social,social interaction,,1.19,13,1.1,18.12,243,25.2
+social,joint action,,0.0,0,0.0,3.89,36,3.7
+social,cooperation,,0.23,6,0.5,20.66,150,15.6
+social,second-person neuroscience,,0.0,0,0.0,0.29,6,0.6
+social,mother-infant,,0.03,1,0.1,7.79,58,6.0
+modality,EEG,B,52.79,584,48.3,54.19,478,49.6
+modality,MEG,B,7.94,120,9.9,6.23,52,5.4
+modality,fNIRS,B,0.42,6,0.5,37.59,329,34.2
+modality,fMRI,B,3.13,39,3.2,14.47,163,16.9
+modality,ECoG or iEEG,B,7.65,107,8.9,0.57,9,0.9
+cognitive,attention,A,25.78,291,24.1,11.19,128,13.3
+cognitive,memory,A,32.37,308,25.5,4.88,49,5.1
+cognitive,perception,A,18.39,241,20.0,5.94,67,7.0
+cognitive,prediction,A,8.62,135,11.2,3.85,48,5.0
+rhythm tests,aperiodic or 1/f,,1.39,14,1.2,0.2,2,0.2
+rhythm tests,surrogate or shuffled,,0.68,13,1.1,0.78,14,1.5
+rhythm tests,lagged coherence,,0.03,1,0.1,0.0,0,0.0
+rhythm tests,burst,,3.49,44,3.6,0.25,5,0.5

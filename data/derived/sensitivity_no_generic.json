@@ -1,0 +1,1335 @@
+{
+ "definition": "strict query = full v0.4 query without 'neural synchronisation', 'neural synchronization' and 'neural coupling'",
+ "full": {
+  "corpus": {
+   "total": 2199,
+   "A_only": 1208,
+   "B_only": 963,
+   "boundary": 28
+  },
+  "growth": {
+   "A_only": {
+    "2010": 14,
+    "2024": 116,
+    "2025": 174,
+    "mean_2010_2012": 27.3,
+    "mean_2022_2024": 116.7,
+    "fit_2010_2024": {
+     "pct": 13.2,
+     "ci": [
+      9.7,
+      16.8
+     ],
+     "doubling": 5.6
+    },
+    "fit_2010_2025": {
+     "pct": 13.4,
+     "ci": [
+      10.3,
+      16.6
+     ],
+     "doubling": 5.5
+    }
+   },
+   "B_only": {
+    "2010": 17,
+    "2024": 127,
+    "2025": 197,
+    "mean_2010_2012": 14.3,
+    "mean_2022_2024": 109.7,
+    "fit_2010_2024": {
+     "pct": 18.1,
+     "ci": [
+      15.6,
+      20.7
+     ],
+     "doubling": 4.2
+    },
+    "fit_2010_2025": {
+     "pct": 18.8,
+     "ci": [
+      16.5,
+      21.3
+     ],
+     "doubling": 4.0
+    }
+   },
+   "total": {
+    "2010": 31,
+    "2024": 244,
+    "2025": 378,
+    "mean_2010_2012": 41.7,
+    "mean_2022_2024": 229.0,
+    "fit_2010_2024": {
+     "pct": 15.1,
+     "ci": [
+      13.3,
+      16.9
+     ],
+     "doubling": 4.9
+    },
+    "fit_2010_2025": {
+     "pct": 15.6,
+     "ci": [
+      13.9,
+      17.3
+     ],
+     "doubling": 4.8
+    }
+   },
+   "B_exceeds_A_years": [
+    2010,
+    2023,
+    2024,
+    2025
+   ],
+   "boundary_2019_on": 23,
+   "boundary_2025": 7,
+   "total_2024_to_2025_pct": 54.9
+  },
+  "citations": {
+   "articles": {
+    "B_to_A": 168,
+    "A_to_B": 116,
+    "ratio": 1.45,
+    "A_to_A": 1770,
+    "B_to_B": 4673
+   },
+   "all": {
+    "B_to_A": 176,
+    "A_to_B": 133,
+    "ratio": 1.32,
+    "A_to_A": 1949,
+    "B_to_B": 5479
+   },
+   "reviews": {
+    "B_to_A": 8,
+    "A_to_B": 17,
+    "ratio": 0.47,
+    "A_to_A": 179,
+    "B_to_B": 806
+   }
+  },
+  "rates": {
+   "articles": {
+    "A_to_A": 2.376,
+    "A_to_B": 0.229,
+    "B_to_A": 0.246,
+    "B_to_B": 9.622,
+    "ratio": 1.07
+   },
+   "all": {
+    "A_to_A": 2.435,
+    "A_to_B": 0.245,
+    "B_to_A": 0.243,
+    "B_to_B": 10.667,
+    "ratio": 0.99
+   }
+  },
+  "sens_no_modality_word": {
+   "dropped": 41,
+   "B_to_A": 161,
+   "A_to_B": 113,
+   "rate_ratio": 1.05
+  },
+  "sens_title_only": {
+   "added": 184,
+   "by_label": {
+    "A_only": 92,
+    "B_only": 92
+   },
+   "B_to_A": 238,
+   "A_to_B": 128,
+   "rate_ratio": 1.35
+  },
+  "vocabulary": {
+   "words": {
+    "A_only": 309899,
+    "B_only": 243954
+   },
+   "social interaction": {
+    "A": {
+     "per10k": 1.19,
+     "papers": 13,
+     "pct": 1.1
+    },
+    "B": {
+     "per10k": 18.12,
+     "papers": 243,
+     "pct": 25.2
+    }
+   },
+   "joint action": {
+    "A": {
+     "per10k": 0.0,
+     "papers": 0,
+     "pct": 0.0
+    },
+    "B": {
+     "per10k": 3.89,
+     "papers": 36,
+     "pct": 3.7
+    }
+   },
+   "cooperation": {
+    "A": {
+     "per10k": 0.23,
+     "papers": 6,
+     "pct": 0.5
+    },
+    "B": {
+     "per10k": 20.66,
+     "papers": 150,
+     "pct": 15.6
+    }
+   },
+   "second-person neuroscience": {
+    "A": {
+     "per10k": 0.0,
+     "papers": 0,
+     "pct": 0.0
+    },
+    "B": {
+     "per10k": 0.29,
+     "papers": 6,
+     "pct": 0.6
+    }
+   },
+   "mother-infant": {
+    "A": {
+     "per10k": 0.03,
+     "papers": 1,
+     "pct": 0.1
+    },
+    "B": {
+     "per10k": 7.79,
+     "papers": 58,
+     "pct": 6.0
+    }
+   },
+   "EEG": {
+    "A": {
+     "per10k": 52.79,
+     "papers": 584,
+     "pct": 48.3
+    },
+    "B": {
+     "per10k": 54.19,
+     "papers": 478,
+     "pct": 49.6
+    }
+   },
+   "MEG": {
+    "A": {
+     "per10k": 7.94,
+     "papers": 120,
+     "pct": 9.9
+    },
+    "B": {
+     "per10k": 6.23,
+     "papers": 52,
+     "pct": 5.4
+    }
+   },
+   "fNIRS": {
+    "A": {
+     "per10k": 0.42,
+     "papers": 6,
+     "pct": 0.5
+    },
+    "B": {
+     "per10k": 37.59,
+     "papers": 329,
+     "pct": 34.2
+    }
+   },
+   "fMRI": {
+    "A": {
+     "per10k": 3.13,
+     "papers": 39,
+     "pct": 3.2
+    },
+    "B": {
+     "per10k": 14.47,
+     "papers": 163,
+     "pct": 16.9
+    }
+   },
+   "ECoG or iEEG": {
+    "A": {
+     "per10k": 7.65,
+     "papers": 107,
+     "pct": 8.9
+    },
+    "B": {
+     "per10k": 0.57,
+     "papers": 9,
+     "pct": 0.9
+    }
+   },
+   "attention": {
+    "A": {
+     "per10k": 25.78,
+     "papers": 291,
+     "pct": 24.1
+    },
+    "B": {
+     "per10k": 11.19,
+     "papers": 128,
+     "pct": 13.3
+    }
+   },
+   "memory": {
+    "A": {
+     "per10k": 32.37,
+     "papers": 308,
+     "pct": 25.5
+    },
+    "B": {
+     "per10k": 4.88,
+     "papers": 49,
+     "pct": 5.1
+    }
+   },
+   "perception": {
+    "A": {
+     "per10k": 18.39,
+     "papers": 241,
+     "pct": 20.0
+    },
+    "B": {
+     "per10k": 5.94,
+     "papers": 67,
+     "pct": 7.0
+    }
+   },
+   "prediction": {
+    "A": {
+     "per10k": 8.62,
+     "papers": 135,
+     "pct": 11.2
+    },
+    "B": {
+     "per10k": 3.85,
+     "papers": 48,
+     "pct": 5.0
+    }
+   },
+   "aperiodic or 1/f": {
+    "A": {
+     "per10k": 1.39,
+     "papers": 14,
+     "pct": 1.2
+    },
+    "B": {
+     "per10k": 0.2,
+     "papers": 2,
+     "pct": 0.2
+    }
+   },
+   "surrogate or shuffled": {
+    "A": {
+     "per10k": 0.68,
+     "papers": 13,
+     "pct": 1.1
+    },
+    "B": {
+     "per10k": 0.78,
+     "papers": 14,
+     "pct": 1.5
+    }
+   },
+   "lagged coherence": {
+    "A": {
+     "per10k": 0.03,
+     "papers": 1,
+     "pct": 0.1
+    },
+    "B": {
+     "per10k": 0.0,
+     "papers": 0,
+     "pct": 0.0
+    }
+   },
+   "burst": {
+    "A": {
+     "per10k": 3.49,
+     "papers": 44,
+     "pct": 3.6
+    },
+    "B": {
+     "per10k": 0.25,
+     "papers": 5,
+     "pct": 0.5
+    }
+   }
+  },
+  "labels": {
+   "in_use": 18,
+   "in_use_not_query": 8,
+   "papers": {
+    "inter-brain connectivity": 29,
+    "interpersonal neural synchrony/synchronisation": 81,
+    "brain-to-brain synchrony": 37,
+    "inter-brain synchronisation": 84,
+    "brain-to-brain coupling": 26,
+    "inter-subject correlation": 19,
+    "inter-brain correlation": 1,
+    "inter-brain synchrony": 132,
+    "inter-brain network": 18,
+    "inter-brain coherence": 9,
+    "multi-brain network": 6,
+    "inter-brain coupling": 39,
+    "neural synchronisation": 265,
+    "neural alignment": 14,
+    "neural coupling": 95,
+    "hyper-brain network": 18,
+    "dual-brain": 24,
+    "neural synchrony": 80
+   },
+   "two_or_more": 193,
+   "pct_two_or_more": 20.0,
+   "zero": 235,
+   "one": 535,
+   "distinct_by_year": {
+    "2010": 5,
+    "2011": 1,
+    "2012": 4,
+    "2013": 6,
+    "2014": 9,
+    "2015": 9,
+    "2016": 10,
+    "2017": 16,
+    "2018": 12,
+    "2019": 14,
+    "2020": 12,
+    "2021": 16,
+    "2022": 15,
+    "2023": 15,
+    "2024": 17,
+    "2025": 13
+   }
+  },
+  "foundational": {
+   "distinct_out_of_corpus": 63247,
+   "top10_overlap": 0,
+   "top10_A": [
+    [
+     "https://openalex.org/W2128495200",
+     196
+    ],
+    [
+     "https://openalex.org/W2165730296",
+     187
+    ],
+    [
+     "https://openalex.org/W1978389345",
+     185
+    ],
+    [
+     "https://openalex.org/W2112575160",
+     161
+    ],
+    [
+     "https://openalex.org/W2166073443",
+     144
+    ],
+    [
+     "https://openalex.org/W2104731571",
+     128
+    ],
+    [
+     "https://openalex.org/W2142875089",
+     128
+    ],
+    [
+     "https://openalex.org/W2094850439",
+     104
+    ],
+    [
+     "https://openalex.org/W2135894974",
+     98
+    ],
+    [
+     "https://openalex.org/W2158866673",
+     98
+    ]
+   ],
+   "top10_B": [
+    [
+     "https://openalex.org/W2130055042",
+     236
+    ],
+    [
+     "https://openalex.org/W2129520886",
+     188
+    ],
+    [
+     "https://openalex.org/W2120986261",
+     144
+    ],
+    [
+     "https://openalex.org/W2124459709",
+     140
+    ],
+    [
+     "https://openalex.org/W2049897179",
+     136
+    ],
+    [
+     "https://openalex.org/W2127271556",
+     133
+    ],
+    [
+     "https://openalex.org/W2803532578",
+     124
+    ],
+    [
+     "https://openalex.org/W2947717764",
+     110
+    ],
+    [
+     "https://openalex.org/W2056689588",
+     108
+    ],
+    [
+     "https://openalex.org/W2096578021",
+     104
+    ]
+   ],
+   "tenth_A": 98,
+   "tenth_B": 104,
+   "lachaux_1999": {
+    "A": 62,
+    "B": 75
+   }
+  },
+  "papers_without_institutions": {
+   "A_only": 133,
+   "B_only": 65
+  },
+  "institutions": {
+   "distinct": 2098,
+   "A_only": 899,
+   "B_only": 660,
+   "both": 521,
+   "boundary_only": 18,
+   "plotted": 188,
+   "labelled": [
+    {
+     "name": "East China Normal University",
+     "A": 1.25,
+     "B": 30.16
+    },
+    {
+     "name": "Università Cattolica del Sacro Cuore",
+     "A": 3.14,
+     "B": 22.51
+    },
+    {
+     "name": "University College London",
+     "A": 9.87,
+     "B": 10.34
+    },
+    {
+     "name": "Beijing Normal University",
+     "A": 3.1,
+     "B": 12.33
+    },
+    {
+     "name": "University of Cambridge",
+     "A": 11.1,
+     "B": 3.02
+    },
+    {
+     "name": "Yale University",
+     "A": 3.33,
+     "B": 10.64
+    },
+    {
+     "name": "Centre National de la Recherche Scientifique",
+     "A": 9.4,
+     "B": 3.29
+    },
+    {
+     "name": "University of Milan",
+     "A": 2.83,
+     "B": 9.2
+    },
+    {
+     "name": "University of North Carolina at Chapel Hill",
+     "A": 9.9,
+     "B": 1.11
+    },
+    {
+     "name": "University of Toronto",
+     "A": 7.92,
+     "B": 3.0
+    },
+    {
+     "name": "Zhejiang University",
+     "A": 2.84,
+     "B": 8.07
+    },
+    {
+     "name": "Max Planck Institute for Human Cognitive and Brain Sciences",
+     "A": 4.95,
+     "B": 5.5
+    },
+    {
+     "name": "Chinese Institute for Brain Research",
+     "A": 1.27,
+     "B": 9.21
+    },
+    {
+     "name": "Stanford University",
+     "A": 3.29,
+     "B": 6.82
+    }
+   ],
+   "largest_A": {
+    "name": "University of Cambridge",
+    "A": 11.1,
+    "B": 3.02
+   },
+   "largest_B": {
+    "name": "East China Normal University",
+    "A": 1.25,
+    "B": 30.16
+   },
+   "largest_total": {
+    "name": "East China Normal University",
+    "A": 1.25,
+    "B": 30.16
+   },
+   "most_balanced_labelled": [
+    {
+     "name": "University College London",
+     "A": 9.87,
+     "B": 10.34
+    },
+    {
+     "name": "Max Planck Institute for Human Cognitive and Brain Sciences",
+     "A": 4.95,
+     "B": 5.5
+    }
+   ],
+   "top15_A_countries": {
+    "US": 4,
+    "GB": 2,
+    "FR": 2,
+    "NL": 2,
+    "CA": 2,
+    "JP": 1,
+    "CN": 1,
+    "DE": 1
+   },
+   "top15_B_countries": {
+    "CN": 6,
+    "IT": 3,
+    "US": 3,
+    "GB": 1,
+    "IL": 1,
+    "SG": 1
+   }
+  }
+ },
+ "strict": {
+  "corpus": {
+   "total": 1894,
+   "A_only": 1226,
+   "B_only": 658,
+   "boundary": 10
+  },
+  "growth": {
+   "A_only": {
+    "2010": 14,
+    "2024": 116,
+    "2025": 179,
+    "mean_2010_2012": 27.3,
+    "mean_2022_2024": 118.0,
+    "fit_2010_2024": {
+     "pct": 13.3,
+     "ci": [
+      9.7,
+      16.9
+     ],
+     "doubling": 5.6
+    },
+    "fit_2010_2025": {
+     "pct": 13.5,
+     "ci": [
+      10.4,
+      16.7
+     ],
+     "doubling": 5.5
+    }
+   },
+   "B_only": {
+    "2010": 5,
+    "2024": 93,
+    "2025": 155,
+    "mean_2010_2012": 5.3,
+    "mean_2022_2024": 81.3,
+    "fit_2010_2024": {
+     "pct": 26.9,
+     "ci": [
+      21.8,
+      32.3
+     ],
+     "doubling": 2.9
+    },
+    "fit_2010_2025": {
+     "pct": 27.2,
+     "ci": [
+      22.7,
+      31.8
+     ],
+     "doubling": 2.9
+    }
+   },
+   "total": {
+    "2010": 19,
+    "2024": 210,
+    "2025": 336,
+    "mean_2010_2012": 32.7,
+    "mean_2022_2024": 200.7,
+    "fit_2010_2024": {
+     "pct": 16.6,
+     "ci": [
+      13.9,
+      19.4
+     ],
+     "doubling": 4.5
+    },
+    "fit_2010_2025": {
+     "pct": 17.0,
+     "ci": [
+      14.6,
+      19.5
+     ],
+     "doubling": 4.4
+    }
+   },
+   "B_exceeds_A_years": [],
+   "boundary_2019_on": 10,
+   "boundary_2025": 2,
+   "total_2024_to_2025_pct": 60.0
+  },
+  "citations": {
+   "articles": {
+    "B_to_A": 85,
+    "A_to_B": 43,
+    "ratio": 1.98,
+    "A_to_A": 1831,
+    "B_to_B": 4065
+   },
+   "all": {
+    "B_to_A": 92,
+    "A_to_B": 49,
+    "ratio": 1.88,
+    "A_to_A": 2022,
+    "B_to_B": 4766
+   },
+   "reviews": {
+    "B_to_A": 7,
+    "A_to_B": 6,
+    "ratio": 1.17,
+    "A_to_A": 191,
+    "B_to_B": 701
+   }
+  },
+  "rates": {
+   "articles": {
+    "A_to_A": 2.387,
+    "A_to_B": 0.134,
+    "B_to_A": 0.167,
+    "B_to_B": 17.636,
+    "ratio": 1.25
+   },
+   "all": {
+    "A_to_A": 2.454,
+    "A_to_B": 0.142,
+    "B_to_A": 0.171,
+    "B_to_B": 19.582,
+    "ratio": 1.2
+   }
+  },
+  "sens_no_modality_word": {
+   "dropped": 19,
+   "B_to_A": 84,
+   "A_to_B": 43,
+   "rate_ratio": 1.22
+  },
+  "sens_title_only": {
+   "added": 177,
+   "by_label": {
+    "A_only": 92,
+    "B_only": 85
+   },
+   "B_to_A": 123,
+   "A_to_B": 45,
+   "rate_ratio": 1.72
+  },
+  "vocabulary": {
+   "words": {
+    "A_only": 314146,
+    "B_only": 159489
+   },
+   "social interaction": {
+    "A": {
+     "per10k": 1.18,
+     "papers": 13,
+     "pct": 1.1
+    },
+    "B": {
+     "per10k": 26.08,
+     "papers": 229,
+     "pct": 34.8
+    }
+   },
+   "joint action": {
+    "A": {
+     "per10k": 0.0,
+     "papers": 0,
+     "pct": 0.0
+    },
+    "B": {
+     "per10k": 5.96,
+     "papers": 36,
+     "pct": 5.5
+    }
+   },
+   "cooperation": {
+    "A": {
+     "per10k": 0.22,
+     "papers": 6,
+     "pct": 0.5
+    },
+    "B": {
+     "per10k": 30.6,
+     "papers": 144,
+     "pct": 21.9
+    }
+   },
+   "second-person neuroscience": {
+    "A": {
+     "per10k": 0.0,
+     "papers": 0,
+     "pct": 0.0
+    },
+    "B": {
+     "per10k": 0.44,
+     "papers": 6,
+     "pct": 0.9
+    }
+   },
+   "mother-infant": {
+    "A": {
+     "per10k": 0.03,
+     "papers": 1,
+     "pct": 0.1
+    },
+    "B": {
+     "per10k": 10.41,
+     "papers": 53,
+     "pct": 8.1
+    }
+   },
+   "EEG": {
+    "A": {
+     "per10k": 52.94,
+     "papers": 593,
+     "pct": 48.4
+    },
+    "B": {
+     "per10k": 53.23,
+     "papers": 319,
+     "pct": 48.5
+    }
+   },
+   "MEG": {
+    "A": {
+     "per10k": 8.05,
+     "papers": 123,
+     "pct": 10.0
+    },
+    "B": {
+     "per10k": 6.33,
+     "papers": 25,
+     "pct": 3.8
+    }
+   },
+   "fNIRS": {
+    "A": {
+     "per10k": 0.41,
+     "papers": 6,
+     "pct": 0.5
+    },
+    "B": {
+     "per10k": 52.29,
+     "papers": 295,
+     "pct": 44.8
+    }
+   },
+   "fMRI": {
+    "A": {
+     "per10k": 3.53,
+     "papers": 40,
+     "pct": 3.3
+    },
+    "B": {
+     "per10k": 10.66,
+     "papers": 77,
+     "pct": 11.7
+    }
+   },
+   "ECoG or iEEG": {
+    "A": {
+     "per10k": 7.58,
+     "papers": 108,
+     "pct": 8.8
+    },
+    "B": {
+     "per10k": 0.38,
+     "papers": 3,
+     "pct": 0.5
+    }
+   },
+   "attention": {
+    "A": {
+     "per10k": 25.69,
+     "papers": 293,
+     "pct": 23.9
+    },
+    "B": {
+     "per10k": 11.47,
+     "papers": 86,
+     "pct": 13.1
+    }
+   },
+   "memory": {
+    "A": {
+     "per10k": 32.21,
+     "papers": 310,
+     "pct": 25.3
+    },
+    "B": {
+     "per10k": 2.88,
+     "papers": 22,
+     "pct": 3.3
+    }
+   },
+   "perception": {
+    "A": {
+     "per10k": 18.34,
+     "papers": 244,
+     "pct": 19.9
+    },
+    "B": {
+     "per10k": 2.76,
+     "papers": 23,
+     "pct": 3.5
+    }
+   },
+   "prediction": {
+    "A": {
+     "per10k": 8.53,
+     "papers": 136,
+     "pct": 11.1
+    },
+    "B": {
+     "per10k": 3.2,
+     "papers": 30,
+     "pct": 4.6
+    }
+   },
+   "aperiodic or 1/f": {
+    "A": {
+     "per10k": 1.37,
+     "papers": 14,
+     "pct": 1.1
+    },
+    "B": {
+     "per10k": 0.19,
+     "papers": 1,
+     "pct": 0.2
+    }
+   },
+   "surrogate or shuffled": {
+    "A": {
+     "per10k": 0.67,
+     "papers": 13,
+     "pct": 1.1
+    },
+    "B": {
+     "per10k": 1.07,
+     "papers": 13,
+     "pct": 2.0
+    }
+   },
+   "lagged coherence": {
+    "A": {
+     "per10k": 0.03,
+     "papers": 1,
+     "pct": 0.1
+    },
+    "B": {
+     "per10k": 0.0,
+     "papers": 0,
+     "pct": 0.0
+    }
+   },
+   "burst": {
+    "A": {
+     "per10k": 3.44,
+     "papers": 44,
+     "pct": 3.6
+    },
+    "B": {
+     "per10k": 0.06,
+     "papers": 1,
+     "pct": 0.2
+    }
+   }
+  },
+  "labels": {
+   "in_use": 18,
+   "in_use_not_query": 10,
+   "papers": {
+    "inter-brain connectivity": 29,
+    "interpersonal neural synchrony/synchronisation": 66,
+    "brain-to-brain synchrony": 34,
+    "inter-brain synchronisation": 81,
+    "brain-to-brain coupling": 26,
+    "inter-subject correlation": 6,
+    "inter-brain correlation": 1,
+    "inter-brain synchrony": 132,
+    "inter-brain network": 18,
+    "inter-brain coherence": 8,
+    "multi-brain network": 6,
+    "inter-brain coupling": 39,
+    "neural synchronisation": 41,
+    "neural alignment": 11,
+    "neural coupling": 28,
+    "hyper-brain network": 18,
+    "dual-brain": 24,
+    "neural synchrony": 56
+   },
+   "two_or_more": 150,
+   "pct_two_or_more": 22.8,
+   "zero": 233,
+   "one": 275,
+   "distinct_by_year": {
+    "2010": 4,
+    "2011": 0,
+    "2012": 2,
+    "2013": 3,
+    "2014": 5,
+    "2015": 7,
+    "2016": 8,
+    "2017": 16,
+    "2018": 11,
+    "2019": 11,
+    "2020": 12,
+    "2021": 14,
+    "2022": 15,
+    "2023": 14,
+    "2024": 16,
+    "2025": 13
+   }
+  },
+  "foundational": {
+   "distinct_out_of_corpus": 54852,
+   "top10_overlap": 0,
+   "top10_A": [
+    [
+     "https://openalex.org/W2128495200",
+     199
+    ],
+    [
+     "https://openalex.org/W1978389345",
+     189
+    ],
+    [
+     "https://openalex.org/W2165730296",
+     189
+    ],
+    [
+     "https://openalex.org/W2112575160",
+     162
+    ],
+    [
+     "https://openalex.org/W2166073443",
+     148
+    ],
+    [
+     "https://openalex.org/W2104731571",
+     130
+    ],
+    [
+     "https://openalex.org/W2142875089",
+     129
+    ],
+    [
+     "https://openalex.org/W2094850439",
+     106
+    ],
+    [
+     "https://openalex.org/W2135894974",
+     100
+    ],
+    [
+     "https://openalex.org/W2158866673",
+     100
+    ]
+   ],
+   "top10_B": [
+    [
+     "https://openalex.org/W2130055042",
+     218
+    ],
+    [
+     "https://openalex.org/W2129520886",
+     181
+    ],
+    [
+     "https://openalex.org/W2049897179",
+     132
+    ],
+    [
+     "https://openalex.org/W2120986261",
+     126
+    ],
+    [
+     "https://openalex.org/W2124459709",
+     123
+    ],
+    [
+     "https://openalex.org/W2127271556",
+     121
+    ],
+    [
+     "https://openalex.org/W2803532578",
+     116
+    ],
+    [
+     "https://openalex.org/W2056689588",
+     107
+    ],
+    [
+     "https://openalex.org/W2096578021",
+     97
+    ],
+    [
+     "https://openalex.org/W2947717764",
+     95
+    ]
+   ],
+   "tenth_A": 100,
+   "tenth_B": 95,
+   "lachaux_1999": {
+    "A": 64,
+    "B": 52
+   }
+  },
+  "papers_without_institutions": {
+   "A_only": 133,
+   "B_only": 48
+  },
+  "institutions": {
+   "distinct": 1858,
+   "A_only": 1057,
+   "B_only": 415,
+   "both": 382,
+   "boundary_only": 4,
+   "plotted": 154,
+   "labelled": [
+    {
+     "name": "East China Normal University",
+     "A": 1.25,
+     "B": 26.74
+    },
+    {
+     "name": "Università Cattolica del Sacro Cuore",
+     "A": 3.14,
+     "B": 21.89
+    },
+    {
+     "name": "University College London",
+     "A": 9.87,
+     "B": 8.54
+    },
+    {
+     "name": "University of Cambridge",
+     "A": 11.1,
+     "B": 2.32
+    },
+    {
+     "name": "University of Milan",
+     "A": 2.83,
+     "B": 9.2
+    },
+    {
+     "name": "Beijing Normal University",
+     "A": 3.1,
+     "B": 8.82
+    },
+    {
+     "name": "Yale University",
+     "A": 3.33,
+     "B": 8.03
+    },
+    {
+     "name": "Centre National de la Recherche Scientifique",
+     "A": 9.55,
+     "B": 1.76
+    },
+    {
+     "name": "University of North Carolina at Chapel Hill",
+     "A": 9.9,
+     "B": 1.11
+    }
+   ],
+   "largest_A": {
+    "name": "University of Cambridge",
+    "A": 11.1,
+    "B": 2.32
+   },
+   "largest_B": {
+    "name": "East China Normal University",
+    "A": 1.25,
+    "B": 26.74
+   },
+   "largest_total": {
+    "name": "East China Normal University",
+    "A": 1.25,
+    "B": 26.74
+   },
+   "most_balanced_labelled": [
+    {
+     "name": "University College London",
+     "A": 9.87,
+     "B": 8.54
+    },
+    {
+     "name": "Yale University",
+     "A": 3.33,
+     "B": 8.03
+    }
+   ],
+   "top15_A_countries": {
+    "GB": 3,
+    "US": 3,
+    "FR": 2,
+    "NL": 2,
+    "CA": 2,
+    "JP": 1,
+    "CN": 1,
+    "DE": 1
+   },
+   "top15_B_countries": {
+    "CN": 6,
+    "US": 3,
+    "IT": 2,
+    "GB": 1,
+    "IL": 1,
+    "SG": 1,
+    "RU": 1
+   }
+  }
+ },
+ "precision": {
+  "full": {
+   "n": 100,
+   "inter_brain": 72,
+   "pct_ci": [
+    72,
+    63,
+    80
+   ],
+   "within_brain": 25
+  },
+  "strict": {
+   "n": 73,
+   "inter_brain": 68,
+   "pct_ci": [
+    93,
+    85,
+    97
+   ],
+   "within_brain": 2
+  },
+  "generic_only": {
+   "n": 27,
+   "within_brain": 23,
+   "inter_brain": 4
+  }
+ },
+ "conclusions": {
+  "Both clusters grow (2010-2024 fit, lower 95% limit above 0)": {
+   "full": true,
+   "strict": true
+  },
+  "Cluster B grows faster than Cluster A (point estimates)": {
+   "full": true,
+   "strict": true
+  },
+  "Cluster B outnumbers Cluster A in every year from 2023": {
+   "full": true,
+   "strict": false
+  },
+  "Boundary set is small and mostly from 2019 on": {
+   "full": true,
+   "strict": true
+  },
+  "Raw counts: B cites A more often than A cites B (articles)": {
+   "full": true,
+   "strict": true
+  },
+  "Cross-field rates are about a tenth or less of the within-field rates (articles)": {
+   "full": true,
+   "strict": true
+  },
+  "Per eligible pair the two cross-field rates are about equal (ratio 0.8-1.25, articles)": {
+   "full": true,
+   "strict": true
+  },
+  "Social terms appear almost only in Cluster B (each B rate at least 10 times the A rate)": {
+   "full": true,
+   "strict": true
+  },
+  "EEG used about equally (rates within 25%)": {
+   "full": true,
+   "strict": true
+  },
+  "fNIRS almost only in B; intracranial mostly in A": {
+   "full": true,
+   "strict": true
+  },
+  "Cognitive terms more frequent in Cluster A": {
+   "full": true,
+   "strict": true
+  },
+  "Aperiodic, surrogate and lagged-coherence tests each named in under 2% of papers in each cluster": {
+   "full": true,
+   "strict": true
+  },
+  "At least 18 coupling labels in use in Cluster B, at least eight outside the query": {
+   "full": true,
+   "strict": true
+  },
+  "The two top-ten lists of foundational works share no entry": {
+   "full": true,
+   "strict": true
+  },
+  "Lachaux et al. (1999) cited by papers in both clusters": {
+   "full": true,
+   "strict": true
+  },
+  "Some institutions contribute to both literatures (Supp. Fig. S1)": {
+   "full": true,
+   "strict": true
+  }
+ }
+}
