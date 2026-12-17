@@ -3,6 +3,7 @@ message: "If you use this code or data, please cite the paper given under prefer
 title: "Across-Brain Rhythms: code and data"
 type: dataset
 repository-code: "https://github.com/nicolashinrichs/across-brain-rhythms"
+doi: 10.5281/zenodo.25340804
 license: MIT
 authors:
   - given-names: Nicolás

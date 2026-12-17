@@ -85,7 +85,7 @@ Each script finds its files relative to its own location. `02_revision_analyses.
 
 All records come from the OpenAlex API (https://openalex.org), which is openly licensed (CC0). Each raw file records its query, or a description of it, and its extraction time in a `provenance` block. The Cluster B extraction of 4 June 2026 ran before "two-brain" was dropped, so its query held 28 phrases. The text filter removes that term and keeps the twelve terms in 26 spelling variants given in Supplementary Appendix A.1. The 6,337 deduplicated records and the 1,469 records without an abstract include papers returned only by "two-brain". OpenAlex is updated continuously, so a re-extraction at a later date may return a slightly different record set.
 
-Each release of this repository is archived on Zenodo. The archive holds the raw OpenAlex records in `data/raw/` with the code and the derived data.
+Each release of this repository is archived on Zenodo (all versions: https://doi.org/10.5281/zenodo.25340804; version v1.0.0: https://doi.org/10.5281/zenodo.25340805). The archive holds the raw OpenAlex records in `data/raw/` with the code and the derived data.
 
 ## Citation
 
