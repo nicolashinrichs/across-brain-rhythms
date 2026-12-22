@@ -37,9 +37,12 @@ authors:
 preferred-citation:
   type: article
   title: "Across-Brain Rhythms"
-  journal: "Neuroscience & Biobehavioral Reviews"
-  status: submitted
   year: 2026
+  url: "https://arxiv.org/abs/2612.29661"
+  identifiers:
+    - type: other
+      value: "arXiv:2612.29661"
+      description: "arXiv preprint"
   authors:
     - given-names: Nicolás
       family-names: Hinrichs
