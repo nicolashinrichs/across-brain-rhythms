@@ -1,6 +1,6 @@
 # Across-Brain Rhythms: code and data
 
-Code and data for the review article "Across-Brain Rhythms" by Nicolás Hinrichs, Merle Fairhurst, Benjamin Rieger, Konrad Lehmann, Dimitris Bolis, Agustín Ibáñez and Leonhard Schilbach (Neuroscience & Biobehavioral Reviews, submitted).
+Code and data for the review article "Across-Brain Rhythms" by Nicolás Hinrichs, Merle Fairhurst, Benjamin Rieger, Konrad Lehmann, Dimitris Bolis, Agustín Ibáñez and Leonhard Schilbach.
 
 The repository holds the bibliometric analysis behind Fig. 1, Supplementary Fig. S1, Supplementary Table S1 and the precision audit in Supplementary Appendix A.1. It compares the literatures on rhythmic cognition (Cluster A) and on hyperscanning (Cluster B) from 2010 to 2025. It also holds the code that draws Fig. 2 and the graphical abstract. No new data were collected. All records come from OpenAlex. Cluster A was extracted on 15 May 2026 and Cluster B on 4 June 2026, following a written protocol (v0.3) amended as v0.4 on 15 June 2026 (methods in Supplementary Appendix A.1). The reported corpus (v0.4) is 2,199 papers: 1,208 Cluster A only, 963 Cluster B only and 28 boundary.
 
@@ -89,7 +89,7 @@ Each release of this repository is archived on Zenodo (all versions: https://doi
 
 ## Citation
 
-Hinrichs, N., Fairhurst, M., Rieger, B., Lehmann, K., Bolis, D., Ibáñez, A., Schilbach, L., 2026. Across-Brain Rhythms. Neuroscience & Biobehavioral Reviews (submitted). Citation metadata are in `CITATION.cff`.
+Hinrichs, N., Fairhurst, M., Rieger, B., Lehmann, K., Bolis, D., Ibáñez, A., & Schilbach, L. (2026). *Across-brain rhythms*. arXiv. https://arxiv.org/abs/2612.29661
 
 ## Licence
 
